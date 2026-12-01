@@ -1,54 +1,87 @@
- # Hi, I'm Huzaifa 
- 
- ![WhatsApp Image 2023-08-22 at 7 29 14 PM](https://github.com/Zaifi059/Zaifi059/assets/125743722/1548cdd4-9773-437e-a83a-64b35da2af39)
+<div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0891B2&center=true&vCenter=true&width=700&lines=Turning+lines+of+code+into+delightful+experiences.;Flutter+%7C+Android+UI%2FUX+%7C+C%23;Building+apps+people+actually+use." alt="Typing SVG" />
 
-# 👨‍💻 Android UI/UX Designer | Flutter Expert | Full-Stack Developer
+<p>
+  <a href="https://www.linkedin.com/in/huzaifa-ihsan-780a73289"><img src="https://img.shields.io/badge/LinkedIn-0891b2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/Zaifi059"><img src="https://img.shields.io/badge/GitHub-1c1917?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://www.buymeacoffee.com/zaifi059"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" /></a>
+  <a href="https://www.ko-fi.com/zaifi059"><img src="https://img.shields.io/badge/Ko--fi-1c1917?style=for-the-badge&logo=kofi&logoColor=white" /></a>
+</p>
 
-# 🔧 Technologies & Tools
- Flutter
-  Android Studio
-   UI/UX Design
-    Java/Kotlin
-     Dart
-      Firebase
-        Git   
-        
-#  What I'm Up To
-Currently, I'm diving deep into the world of Flutter.
-Exploring innovative ways to create beautiful and performant applications. 
-I believe that a well-designed user interface can greatly enhance the user experiences.
-I'm always eager to learn about the latest trends and best practices in UI/UX design.
+</div>
 
-# 🌟 Achievements
-Created and launched several successful Flutter applications available on Google Play Store.
-Contributed to open-source Flutter projects, collaborating with developers worldwide to improve the Flutter ecosystem.
-Conducted workshops and webinars to share my knowledge and expertise in Android UI/UX and Flutter development.
+---
 
-#  Let's Connect
-I'm always excited to connect with fellow developers, designers, and anyone interested in the world of Android UI/UX and Flutter.
-Feel free to reach out to me on LinkedIn or GitHub. Let's collaborate and create amazing things together!
+## About Me
 
+I'm a developer focused on **Flutter** and **Android UI/UX**. I build cross-platform apps that balance clean engineering with thoughtful design.
 
+- 📱 Created and launched several successful Flutter applications on the **Google Play Store**
+- 🤝 Contributing to open-source Flutter projects and collaborating with developers worldwide
+- 🎤 Conducted workshops and webinars on Android UI/UX and Flutter development
+- 🌱 Currently exploring: *advanced state management, animations, and performance tuning in Flutter*
 
+---
 
-<p align="left"> <a href="https://codesandbox.io/u/royalprince5959" target="_blank" rel="noreferrer"> 
+## Tech Stack
 
-<b>My GitHub Stats</b>
+<p>
+  <img src="https://skillicons.dev/icons?i=dart,flutter,androidstudio,kotlin,csharp,git,github,figma,firebase" />
+</p>
 
-<a href="http://www.github.com/Zaifi059"><img src="https://github-readme-streak-stats.herokuapp.com/?user=Zaifi059&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+---
 
-<a href="https://github.com/Zaifi059" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zaifi059&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+## Featured Projects
 
-### Support Me
+| Project | Description | Stack |
+|---|---|---|
+| 📱 **Play Store App** | Flutter app published on Google Play. [View listing](https://play.google.com/store/apps/details?id=YOUR_APP_ID) | Flutter, Dart |
+| 🎮 **P2P Local Tic Tac Toe** | Desktop multiplayer game with a Discovered Players list, refresh-to-scan, and a 3×3 board | C#, .NET |
+| 🛒 **D.A Store** | Store application project | Flutter, Dart |
+| 🧾 **Arena POS System** | Point-of-sale system for retail operations | Flutter, Dart |
 
-<ul style="list-style-type: none; margin: 0;">
+> Add a live demo, screenshot, or GIF for each project to make it stand out.
 
-<li style="display: inline-block; margin-right: 0.25rem;"><a href="https://www.buymeacoffee.com/zaifi059"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="150"/></a></li>
+---
 
-<li style="display: inline-block; margin-right: 0.25rem;"><a href="https://www.ko-fi.com/zaifi059"><img src="https://storage.ko-fi.com/cdn/kofi2.png?v=3" width="150"/></a></li>
+## GitHub Stats
 
-</ul>
+<p align="left">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Zaifi059&show_icons=true&theme=radical&hide_border=true&bg_color=1c1917&title_color=0891b2&icon_color=0891b2&text_color=ffffff" alt="GitHub Stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zaifi059&layout=compact&langs_count=8&hide_border=true&bg_color=1c1917&title_color=0891b2&text_color=ffffff" alt="Top Languages" />
+</p>
 
- 
-  # "Turning lines of code into delightful experiences."
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Zaifi059&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" alt="Streak Stats" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=Zaifi059&theme=onedark&no-frame=true&row=1&column=6" alt="Trophies" />
+
+---
+
+## Let's Connect
+
+I'm always excited to connect with fellow developers, designers, and anyone interested in Flutter and Android UI/UX. Reach out on LinkedIn or email, or open an issue on any of my repos. Let's build something great together!
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/huzaifa-ihsan-780a73289"><img src="https://img.shields.io/badge/LinkedIn-0891b2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:Huzaifaihsan059@gmail.com"><img src="https://img.shields.io/badge/Email-0891b2?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="https://codesandbox.io/u/royalprince5959"><img src="https://img.shields.io/badge/CodeSandbox-0891b2?style=flat-square&logo=codesandbox&logoColor=white" /></a>
+</p>
+
+📧 **Email:** [Huzaifaihsan059@gmail.com](mailto:Huzaifaihsan059@gmail.com)
+🔗 **LinkedIn:** [linkedin.com/in/huzaifa-ihsan-780a73289](https://www.linkedin.com/in/huzaifa-ihsan-780a73289)
+
+---
+
+<div align="center">
+
+### ⭐ Support My Work
+
+<a href="https://www.buymeacoffee.com/zaifi059"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="150"/></a>
+<a href="https://www.ko-fi.com/zaifi059"><img src="https://storage.ko-fi.com/cdn/kofi2.png?v=3" width="150"/></a>
+
+<br/><br/>
+
+*"Turning lines of code into delightful experiences."*
+
+</div>
