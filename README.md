@@ -1,195 +1,231 @@
-# Hi, I'm Huzaifa Ihsan 👋
 
-### Software Developer \| Founder & CEO at DigiZone Solutions
+<!-- ===================== PROFILE HEADER ===================== -->
 
-I build modern digital experiences, scalable web applications, and
-software solutions that solve real-world problems.
+<div align="center">
 
-I'm passionate about transforming ideas into functional products through
-clean code, thoughtful UI/UX, and emerging technologies.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0891B2,100:06B6D4&height=220&section=header&text=HUZAIFA%20IHSAN&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20Founder%20%7C%20Tech%20Enthusiast&descAlignY=58&descSize=17" width="100%" />
 
--   🚀 Founder & CEO of [DigiZone
-    Solutions](https://digizonesolutions.online)
--   💻 Exploring full-stack development and software engineering
--   🤖 Interested in AI, machine learning, LLMs, and AI agents
--   🌐 Building modern web applications and business solutions
--   🎓 BS Computer Science student at COMSATS University Islamabad
--   📍 Pakistan
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=700&lines=Building+Modern+Digital+Experiences;Full-Stack+%26+Software+Development;Exploring+AI%2C+Automation+%26+Innovation;Founder+%40+DigiZone+Solutions" alt="Typing SVG" />
+</a>
 
-------------------------------------------------------------------------
+<br/>
 
-## 🌐 Connect With Me
+<a href="https://github.com/Zaifi059">
+<img src="https://komarev.com/ghpvc/?username=Zaifi059&label=PROFILE%20VIEWS&color=0891b2&style=for-the-badge" />
+</a>
 
-```{=html}
+<a href="https://github.com/Zaifi059?tab=followers">
+<img src="https://img.shields.io/github/followers/Zaifi059?label=FOLLOWERS&style=for-the-badge&color=0891b2" />
+</a>
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+Hi, I'm **Huzaifa Ihsan**, a Software Developer and technology enthusiast passionate about building modern applications, scalable systems, and meaningful digital experiences.
+
+I enjoy turning ideas into functional products by combining software engineering, creative problem-solving, and modern technologies.
+
+- 🚀 Founder & CEO of **[DigiZone Solutions](https://digizonesolutions.online)**
+- 💻 Interested in Full-Stack Development and Software Engineering.
+- 🤖 Exploring Artificial Intelligence, Machine Learning, LLMs, and AI Agents.
+- 🌐 Building web applications, business platforms, and digital products.
+- 📱 Exploring mobile application development with Flutter.
+- 🎓 BS Computer Science Student at COMSATS University Islamabad.
+- 📍 Pakistan
+
+**My philosophy:** Don't just write code. Build something that creates value.
+
+---
+
+## 🌐 Let's Connect
+
+<p align="center">
+<a href="https://www.linkedin.com/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://github.com/Zaifi059" target="_blank">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://huzaifaihsan.me" target="_blank">
+<img src="https://img.shields.io/badge/Portfolio-Visit-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+<a href="mailto:digizonesolutionsx@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://digizonesolutions.online" target="_blank">
+<img src="https://img.shields.io/badge/DigiZone-Solutions-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+</p>
+
+---
+
+## 🛠️ Technologies & Tools
+
+### Programming Languages
+
 <p align="left">
-```
-`<a href="https://github.com/Zaifi059">`{=html}
-`<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />`{=html}
-`</a>`{=html} `<a href="https://huzaifaihsan.me">`{=html}
-`<img src="https://img.shields.io/badge/Portfolio-Visit-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />`{=html}
-`</a>`{=html} `<a href="https://digizonesolutions.online">`{=html}
-`<img src="https://img.shields.io/badge/DigiZone-Solutions-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="DigiZone Solutions" />`{=html}
-`</a>`{=html} `<a href="mailto:digizonesolutionsx@gmail.com">`{=html}
-`<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />`{=html}
-`</a>`{=html}
-```{=html}
+<img src="https://skillicons.dev/icons?i=python,java,cpp,cs,php,javascript,dart&theme=dark" />
 </p>
-```
 
-------------------------------------------------------------------------
-
-## 🛠️ Tech Stack & Tools
-
-### Languages
-
-```{=html}
-<p>
-```
-`<img src="https://skillicons.dev/icons?i=python,java,cpp,cs,php,js,dart" alt="Programming languages" />`{=html}
-```{=html}
-</p>
-```
 ### Frontend Development
 
-```{=html}
-<p>
-```
-`<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind" alt="Frontend technologies" />`{=html}
-```{=html}
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind&theme=dark" />
 </p>
-```
-### Backend & Databases
 
-```{=html}
-<p>
-```
-`<img src="https://skillicons.dev/icons?i=django,flask,laravel,nodejs,supabase,mysql,sqlite,postgres" alt="Backend and database technologies" />`{=html}
-```{=html}
+### Backend & Database
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=django,flask,laravel,nodejs,supabase,mysql,sqlite,postgres&theme=dark" />
 </p>
-```
+
 ### Mobile & Desktop Development
 
-```{=html}
-<p>
-```
-`<img src="https://skillicons.dev/icons?i=flutter,dart,dotnet" alt="Mobile and desktop technologies" />`{=html}
-```{=html}
+<p align="left">
+<img src="https://skillicons.dev/icons?i=flutter,dart,dotnet&theme=dark" />
 </p>
-```
-### AI, Automation & Developer Tools
 
-```{=html}
-<p>
-```
-`<img src="https://skillicons.dev/icons?i=tensorflow,git,github,vscode,linux,figma,docker" alt="AI and developer tools" />`{=html}
-```{=html}
+### AI, Automation & Development Tools
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,tensorflow,git,github,vscode,linux,figma,docker&theme=dark" />
 </p>
-```
 
-------------------------------------------------------------------------
+---
 
 ## 🚀 Featured Projects
 
+<table>
+<tr>
+<td width="50%">
+
 ### 🛍️ D.A Store
 
-A clothing e-commerce project with a focus on the online shopping
-experience and business management workflows.
+A modern clothing e-commerce platform with business management and integrated POS capabilities.
 
--   **Tech:** Web technologies and JavaScript
--   **Repository:** [D.A Store Source
-    Code](https://github.com/Zaifi059/D.A-STORE-SOURCE)
+**Focus:** E-commerce, Inventory, POS
+
+<a href="https://github.com/Zaifi059/D.A-STORE-SOURCE">
+<img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+<td width="50%">
 
 ### 🌐 Personal Portfolio
 
-My personal portfolio showcasing my work, technical interests, and
-professional journey.
+A personal developer portfolio showcasing projects, technical skills, and professional experience.
 
--   **Website:** [huzaifaihsan.me](https://huzaifaihsan.me)
--   **Repository:** [Personal
-    Portfolio](https://github.com/Zaifi059/personal-portfolio-V)
+**Focus:** React, Web Development, UI/UX
+
+<a href="https://github.com/Zaifi059/personal-portfolio-V">
+<img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%">
 
 ### 💻 Web Technologies
 
-A collection of web development coursework, practical exercises, and
-projects.
+Academic and practical web development projects, experiments, and assignments.
 
--   **Repository:** [Web
-    Technologies](https://github.com/Zaifi059/HUZAIFA-IHSAN-FA22-BCS-057--WEB-TECHNOLOGIES)
+**Focus:** HTML, CSS, JavaScript
 
-------------------------------------------------------------------------
+<a href="https://github.com/Zaifi059/HUZAIFA-IHSAN-FA22-BCS-057--WEB-TECHNOLOGIES">
+<img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+<td width="50%">
+
+### 🤖 AI & Software Projects
+
+Exploring intelligent applications, automation, and software engineering through practical projects.
+
+**Focus:** Python, AI, Automation
+
+<a href="https://github.com/Zaifi059?tab=repositories">
+<img src="https://img.shields.io/badge/Explore%20Repositories-181717?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+---
 
 ## 📊 GitHub Analytics
 
-```{=html}
-<p align="center">
-```
-`<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Zaifi059&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Huzaifa's GitHub statistics" />`{=html}
-`<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Zaifi059&theme=tokyonight&hide_border=true" alt="Huzaifa's GitHub streak" />`{=html}
-```{=html}
-</p>
-```
-```{=html}
-<p align="center">
-```
-`<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zaifi059&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used programming languages" />`{=html}
-```{=html}
-</p>
-```
+<div align="center">
 
-------------------------------------------------------------------------
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Zaifi059&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
-## 🐍 Contribution Activity
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Zaifi059&theme=tokyonight&hide_border=true" />
 
-```{=html}
-<p align="center">
-```
-`<img src="https://raw.githubusercontent.com/Zaifi059/Zaifi059/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />`{=html}
-```{=html}
-</p>
-```
-> To enable the contribution snake, configure the GitHub Actions
-> workflow in this profile repository. Until the workflow runs, the
-> image may not appear.
+<br/>
 
-------------------------------------------------------------------------
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zaifi059&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
-## 💡 Beyond Coding
+</div>
 
-I believe great software is not just about writing code. It's about
-understanding problems, creating meaningful experiences, and building
-products that deliver value.
+---
 
-Through **DigiZone Solutions**, I'm exploring the intersection of
-technology, business, and innovation.
+## 📈 Contribution Activity
 
-I'm always interested in connecting with developers, founders,
-designers, and people building something meaningful.
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Zaifi059&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Zaifi059/Zaifi059/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
+
+</div>
+
+---
+
+## 💡 What I'm Working Towards
+
+- Building scalable and production-ready software.
+- Developing AI-powered applications and automation systems.
+- Improving my full-stack and software architecture skills.
+- Creating products that solve real business problems.
+- Growing DigiZone Solutions into a technology-driven software company.
+
+---
 
 ## 🤝 Let's Build Something Together
 
-Have an interesting idea, collaboration opportunity, or project in mind?
-Let's connect.
+I'm always interested in connecting with developers, designers, founders, and entrepreneurs.
 
-```{=html}
-<p align="center">
-```
-`<a href="https://huzaifaihsan.me">`{=html}
-`<img src="https://img.shields.io/badge/Explore%20My%20Portfolio-Visit%20Website-0891B2?style=for-the-badge" alt="Visit my portfolio" />`{=html}
-`</a>`{=html}
-```{=html}
-</p>
-```
-```{=html}
-<h3 align="center">
-```
-"Turning ideas into code. Turning code into impact."
-```{=html}
-</h3>
-```
-```{=html}
-<p align="center">
-```
-`<img src="https://komarev.com/ghpvc/?username=Zaifi059&label=Profile%20Views&color=0891b2&style=flat" alt="Profile views" />`{=html}
-```{=html}
-</p>
-```
+Whether it's a collaboration, an interesting project, or simply exchanging ideas, feel free to reach out.
+
+<div align="center">
+
+<a href="https://huzaifaihsan.me">
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+<a href="https://digizonesolutions.online">
+<img src="https://img.shields.io/badge/VISIT%20DIGIZONE-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+<br/><br/>
+
+### "Turning Ideas Into Code. Turning Code Into Impact."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:0891B2,100:0F172A&height=120&section=footer" width="100%" />
+
+</div>
