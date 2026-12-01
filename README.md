@@ -1,87 +1,195 @@
-<div align="center">
+# Hi, I'm Huzaifa Ihsan 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0891B2&center=true&vCenter=true&width=700&lines=Turning+lines+of+code+into+delightful+experiences.;Flutter+%7C+Android+UI%2FUX+%7C+C%23;Building+apps+people+actually+use." alt="Typing SVG" />
+### Software Developer \| Founder & CEO at DigiZone Solutions
 
-<p>
-  <a href="https://www.linkedin.com/in/huzaifa-ihsan-780a73289"><img src="https://img.shields.io/badge/LinkedIn-0891b2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/Zaifi059"><img src="https://img.shields.io/badge/GitHub-1c1917?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://www.buymeacoffee.com/zaifi059"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" /></a>
-  <a href="https://www.ko-fi.com/zaifi059"><img src="https://img.shields.io/badge/Ko--fi-1c1917?style=for-the-badge&logo=kofi&logoColor=white" /></a>
-</p>
+I build modern digital experiences, scalable web applications, and
+software solutions that solve real-world problems.
 
-</div>
+I'm passionate about transforming ideas into functional products through
+clean code, thoughtful UI/UX, and emerging technologies.
 
----
+-   🚀 Founder & CEO of [DigiZone
+    Solutions](https://digizonesolutions.online)
+-   💻 Exploring full-stack development and software engineering
+-   🤖 Interested in AI, machine learning, LLMs, and AI agents
+-   🌐 Building modern web applications and business solutions
+-   🎓 BS Computer Science student at COMSATS University Islamabad
+-   📍 Pakistan
 
-## About Me
+------------------------------------------------------------------------
 
-I'm a developer focused on **Flutter** and **Android UI/UX**. I build cross-platform apps that balance clean engineering with thoughtful design.
+## 🌐 Connect With Me
 
-- 📱 Created and launched several successful Flutter applications on the **Google Play Store**
-- 🤝 Contributing to open-source Flutter projects and collaborating with developers worldwide
-- 🎤 Conducted workshops and webinars on Android UI/UX and Flutter development
-- 🌱 Currently exploring: *advanced state management, animations, and performance tuning in Flutter*
-
----
-
-## Tech Stack
-
-<p>
-  <img src="https://skillicons.dev/icons?i=dart,flutter,androidstudio,kotlin,csharp,git,github,figma,firebase" />
-</p>
-
----
-
-## Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| 📱 **Play Store App** | Flutter app published on Google Play. [View listing](https://play.google.com/store/apps/details?id=YOUR_APP_ID) | Flutter, Dart |
-| 🎮 **P2P Local Tic Tac Toe** | Desktop multiplayer game with a Discovered Players list, refresh-to-scan, and a 3×3 board | C#, .NET |
-| 🛒 **D.A Store** | Store application project | Flutter, Dart |
-| 🧾 **Arena POS System** | Point-of-sale system for retail operations | Flutter, Dart |
-
-> Add a live demo, screenshot, or GIF for each project to make it stand out.
-
----
-
-## GitHub Stats
-
+```{=html}
 <p align="left">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Zaifi059&show_icons=true&theme=radical&hide_border=true&bg_color=1c1917&title_color=0891b2&icon_color=0891b2&text_color=ffffff" alt="GitHub Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zaifi059&layout=compact&langs_count=8&hide_border=true&bg_color=1c1917&title_color=0891b2&text_color=ffffff" alt="Top Languages" />
+```
+`<a href="https://github.com/Zaifi059">`{=html}
+`<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />`{=html}
+`</a>`{=html} `<a href="https://huzaifaihsan.me">`{=html}
+`<img src="https://img.shields.io/badge/Portfolio-Visit-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />`{=html}
+`</a>`{=html} `<a href="https://digizonesolutions.online">`{=html}
+`<img src="https://img.shields.io/badge/DigiZone-Solutions-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="DigiZone Solutions" />`{=html}
+`</a>`{=html} `<a href="mailto:digizonesolutionsx@gmail.com">`{=html}
+`<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />`{=html}
+`</a>`{=html}
+```{=html}
 </p>
+```
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Zaifi059&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" alt="Streak Stats" />
+------------------------------------------------------------------------
 
-<img src="https://github-profile-trophy.vercel.app/?username=Zaifi059&theme=onedark&no-frame=true&row=1&column=6" alt="Trophies" />
+## 🛠️ Tech Stack & Tools
 
----
+### Languages
 
-## Let's Connect
-
-I'm always excited to connect with fellow developers, designers, and anyone interested in Flutter and Android UI/UX. Reach out on LinkedIn or email, or open an issue on any of my repos. Let's build something great together!
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/huzaifa-ihsan-780a73289"><img src="https://img.shields.io/badge/LinkedIn-0891b2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:Huzaifaihsan059@gmail.com"><img src="https://img.shields.io/badge/Email-0891b2?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="https://codesandbox.io/u/royalprince5959"><img src="https://img.shields.io/badge/CodeSandbox-0891b2?style=flat-square&logo=codesandbox&logoColor=white" /></a>
+```{=html}
+<p>
+```
+`<img src="https://skillicons.dev/icons?i=python,java,cpp,cs,php,js,dart" alt="Programming languages" />`{=html}
+```{=html}
 </p>
+```
+### Frontend Development
 
-📧 **Email:** [Huzaifaihsan059@gmail.com](mailto:Huzaifaihsan059@gmail.com)
-🔗 **LinkedIn:** [linkedin.com/in/huzaifa-ihsan-780a73289](https://www.linkedin.com/in/huzaifa-ihsan-780a73289)
+```{=html}
+<p>
+```
+`<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind" alt="Frontend technologies" />`{=html}
+```{=html}
+</p>
+```
+### Backend & Databases
 
----
+```{=html}
+<p>
+```
+`<img src="https://skillicons.dev/icons?i=django,flask,laravel,nodejs,supabase,mysql,sqlite,postgres" alt="Backend and database technologies" />`{=html}
+```{=html}
+</p>
+```
+### Mobile & Desktop Development
 
-<div align="center">
+```{=html}
+<p>
+```
+`<img src="https://skillicons.dev/icons?i=flutter,dart,dotnet" alt="Mobile and desktop technologies" />`{=html}
+```{=html}
+</p>
+```
+### AI, Automation & Developer Tools
 
-### ⭐ Support My Work
+```{=html}
+<p>
+```
+`<img src="https://skillicons.dev/icons?i=tensorflow,git,github,vscode,linux,figma,docker" alt="AI and developer tools" />`{=html}
+```{=html}
+</p>
+```
 
-<a href="https://www.buymeacoffee.com/zaifi059"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="150"/></a>
-<a href="https://www.ko-fi.com/zaifi059"><img src="https://storage.ko-fi.com/cdn/kofi2.png?v=3" width="150"/></a>
+------------------------------------------------------------------------
 
-<br/><br/>
+## 🚀 Featured Projects
 
-*"Turning lines of code into delightful experiences."*
+### 🛍️ D.A Store
 
-</div>
+A clothing e-commerce project with a focus on the online shopping
+experience and business management workflows.
+
+-   **Tech:** Web technologies and JavaScript
+-   **Repository:** [D.A Store Source
+    Code](https://github.com/Zaifi059/D.A-STORE-SOURCE)
+
+### 🌐 Personal Portfolio
+
+My personal portfolio showcasing my work, technical interests, and
+professional journey.
+
+-   **Website:** [huzaifaihsan.me](https://huzaifaihsan.me)
+-   **Repository:** [Personal
+    Portfolio](https://github.com/Zaifi059/personal-portfolio-V)
+
+### 💻 Web Technologies
+
+A collection of web development coursework, practical exercises, and
+projects.
+
+-   **Repository:** [Web
+    Technologies](https://github.com/Zaifi059/HUZAIFA-IHSAN-FA22-BCS-057--WEB-TECHNOLOGIES)
+
+------------------------------------------------------------------------
+
+## 📊 GitHub Analytics
+
+```{=html}
+<p align="center">
+```
+`<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Zaifi059&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Huzaifa's GitHub statistics" />`{=html}
+`<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Zaifi059&theme=tokyonight&hide_border=true" alt="Huzaifa's GitHub streak" />`{=html}
+```{=html}
+</p>
+```
+```{=html}
+<p align="center">
+```
+`<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zaifi059&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used programming languages" />`{=html}
+```{=html}
+</p>
+```
+
+------------------------------------------------------------------------
+
+## 🐍 Contribution Activity
+
+```{=html}
+<p align="center">
+```
+`<img src="https://raw.githubusercontent.com/Zaifi059/Zaifi059/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />`{=html}
+```{=html}
+</p>
+```
+> To enable the contribution snake, configure the GitHub Actions
+> workflow in this profile repository. Until the workflow runs, the
+> image may not appear.
+
+------------------------------------------------------------------------
+
+## 💡 Beyond Coding
+
+I believe great software is not just about writing code. It's about
+understanding problems, creating meaningful experiences, and building
+products that deliver value.
+
+Through **DigiZone Solutions**, I'm exploring the intersection of
+technology, business, and innovation.
+
+I'm always interested in connecting with developers, founders,
+designers, and people building something meaningful.
+
+## 🤝 Let's Build Something Together
+
+Have an interesting idea, collaboration opportunity, or project in mind?
+Let's connect.
+
+```{=html}
+<p align="center">
+```
+`<a href="https://huzaifaihsan.me">`{=html}
+`<img src="https://img.shields.io/badge/Explore%20My%20Portfolio-Visit%20Website-0891B2?style=for-the-badge" alt="Visit my portfolio" />`{=html}
+`</a>`{=html}
+```{=html}
+</p>
+```
+```{=html}
+<h3 align="center">
+```
+"Turning ideas into code. Turning code into impact."
+```{=html}
+</h3>
+```
+```{=html}
+<p align="center">
+```
+`<img src="https://komarev.com/ghpvc/?username=Zaifi059&label=Profile%20Views&color=0891b2&style=flat" alt="Profile views" />`{=html}
+```{=html}
+</p>
+```
