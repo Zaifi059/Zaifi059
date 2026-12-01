@@ -2,8 +2,9 @@
 <!-- ===================== PROFILE HEADER ===================== -->
 
 <div align="center">
+  <img src="assets/profile-banner.png" width="100%" alt="Huzaifa Ihsan Banner">
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0891B2,100:06B6D4&height=220&section=header&text=HUZAIFA%20IHSAN&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20Founder%20%7C%20Tech%20Enthusiast&descAlignY=58&descSize=17" width="100%" />
 
 <a href="https://git.io/typing-svg">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=700&lines=Building+Modern+Digital+Experiences;Full-Stack+%26+Software+Development;Exploring+AI%2C+Automation+%26+Innovation;Founder+%40+DigiZone+Solutions" alt="Typing SVG" />
