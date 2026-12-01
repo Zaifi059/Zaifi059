@@ -166,6 +166,12 @@ Exploring intelligent applications, automation, and software engineering through
 
 <div align="center">
 
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Zaifi059&theme=tokyonight&hide_border=true" width="85%" alt="GitHub Streak Stats"/>
+
+</div>
+
+<div align="center">
+
 <img src="./profile/stats.svg" width="49%" />
 <img src="./profile/top-langs.svg" width="49%" />
 
@@ -173,9 +179,7 @@ Exploring intelligent applications, automation, and software engineering through
 
 
 
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zaifi059&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
-</div>
 
 ---
 
