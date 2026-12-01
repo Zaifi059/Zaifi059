@@ -161,15 +161,17 @@ Exploring intelligent applications, automation, and software engineering through
 
 ---
 
+
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Zaifi059&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img src="./profile/stats.svg" width="49%" />
+<img src="./profile/top-langs.svg" width="49%" />
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Zaifi059&theme=tokyonight&hide_border=true" />
+</div>
 
-<br/>
+
 
 <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zaifi059&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
